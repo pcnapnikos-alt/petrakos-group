@@ -4,18 +4,41 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Petrakos Group Όμιλος</title>
-<style>body{font-family:system-ui,Arial,sans-serif;margin:0;background:#111827;color:#f9fafb}main{max-width:1000px;margin:auto;padding:48px 20px}h1{font-size:2.8rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:32px}.card{background:#1f2937;padding:24px;border-radius:16px;color:#f9fafb;text-decoration:none}.card h2{margin-top:0;color:#fbbf24}.card:hover{background:#374151}</style>
+<meta name="description" content="Petrakos Group Όμιλος: NickFix, Nistudio Petrakos, 1st.error και Discord.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#050505;color:#fff7ed;line-height:1.6;min-height:100vh;background-image:radial-gradient(900px 500px at 10% 0%,rgba(249,115,22,.38),transparent 60%),radial-gradient(900px 600px at 95% 15%,rgba(236,72,153,.38),transparent 60%)}
+a{color:inherit;text-decoration:none}
+main{max-width:1120px;margin:auto;padding:72px 20px 56px}
+.hero{text-align:center;margin-bottom:52px}
+.badge{display:inline-block;padding:7px 16px;border:1px solid rgba(251,146,60,.6);border-radius:999px;background:rgba(249,115,22,.12);color:#fdba74;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.8rem,8vw,5.6rem);line-height:1.02;margin:22px 0 14px;letter-spacing:-.03em}
+h1 .orange{color:#fb923c}h1 .pink{color:#f472b6}
+.sub{max-width:680px;margin:auto;color:#d6d3d1;font-size:1.12rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{position:relative;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:34px 26px;transition:.25s;display:block}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,#f97316,#ec4899)}
+.card:hover{transform:translateY(-8px);border-color:#f472b6;box-shadow:0 24px 55px rgba(0,0,0,.6)}
+.icon{font-size:3.2rem;line-height:1}.card h2{margin:18px 0 8px;font-size:1.55rem}.card p{margin:0;color:#d6d3d1}
+.go{display:inline-block;margin-top:22px;font-weight:800;color:#fb923c}.card:hover .go{color:#f472b6}
+footer{text-align:center;color:#a8a29e;padding:34px 20px;border-top:1px solid rgba(255,255,255,.1)}
+@media(max-width:560px){main{padding:52px 16px 42px}.card{padding:28px 22px}}
+</style>
 </head>
 <body>
 <main>
-<h1>Petrakos Group Όμιλος</h1>
-<p>Όλες οι δραστηριότητες του ομίλου σε ένα σημείο.</p>
+<header class="hero">
+<span class="badge">✨ Ο όμιλος</span>
+<h1>Petrakos <span class="orange">Group</span> <span class="pink">Όμιλος</span></h1>
+<p class="sub">Τεχνολογία, δημιουργία και μουσική — όλες οι δραστηριότητες του ομίλου, σε ένα σημείο. Διάλεξε πού θέλεις να πας.</p>
+</header>
 <section class="grid">
-<a class="card" href="https://pcnapnikos-alt.github.io/nickfix/"><h2>NickFix</h2><p>Το όπλο στην τεχνολογία: NickFix — επισκευές κινητών, tablet, laptop, PC, TV και κονσολών.</p></a>
-<a class="card" href="https://nistudiopetrakos-140297.webnode.gr/"><h2>Nistudio Petrakos</h2><p>Επισκεφθείτε το Nistudio Petrakos.</p></a>
-<a class="card" href="https://youtube.com/@1sterrormusic"><h2>1st.error</h2><p>Μουσική στο YouTube — 1st.error.</p></a>
-<a class="card" href="https://discord.gg/9Y8zJw8qHY"><h2>Discord</h2><p>Ελάτε στην κοινότητά μας στο Discord.</p></a>
+<a class="card" href="https://pcnapnikos-alt.github.io/nickfix/"><div class="icon">🔧</div><h2>NickFix</h2><p>Το όπλο στην τεχνολογία: NickFix — επισκευές κινητών, tablet, laptop, PC, TV και κονσολών.</p><span class="go">Μπες στο NickFix →</span></a>
+<a class="card" href="https://nistudiopetrakos-140297.webnode.gr/"><div class="icon">🎨</div><h2>Nistudio Petrakos</h2><p>Δημιουργία και studio — επισκεφθείτε το Nistudio Petrakos.</p><span class="go">Μπες στο Nistudio →</span></a>
+<a class="card" href="https://youtube.com/@1sterrormusic"><div class="icon">🎵</div><h2>1st.error</h2><p>Μουσική στο YouTube — άκουσε τα κομμάτια του 1st.error.</p><span class="go">Άκου στο YouTube →</span></a>
+<a class="card" href="https://discord.gg/9Y8zJw8qHY"><div class="icon">💬</div><h2>Discord</h2><p>Έλα στην κοινότητά μας στο Discord και πες ένα γεια.</p><span class="go">Μπες στο Discord →</span></a>
 </section>
 </main>
+<footer>Petrakos Group Όμιλος</footer>
 </body>
 </html>
