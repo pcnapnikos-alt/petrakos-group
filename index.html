@@ -6,39 +6,106 @@
 <title>Petrakos Group Όμιλος</title>
 <meta name="description" content="Petrakos Group Όμιλος: NickFix, Nistudio Petrakos, 1st.error και Discord.">
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#050505;color:#fff7ed;line-height:1.6;min-height:100vh;background-image:radial-gradient(900px 500px at 10% 0%,rgba(249,115,22,.38),transparent 60%),radial-gradient(900px 600px at 95% 15%,rgba(236,72,153,.38),transparent 60%)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#050505;color:#fff7ed;line-height:1.65;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-main{max-width:1120px;margin:auto;padding:72px 20px 56px}
-.hero{text-align:center;margin-bottom:52px}
-.badge{display:inline-block;padding:7px 16px;border:1px solid rgba(251,146,60,.6);border-radius:999px;background:rgba(249,115,22,.12);color:#fdba74;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2.8rem,8vw,5.6rem);line-height:1.02;margin:22px 0 14px;letter-spacing:-.03em}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-16px) rotate(3deg)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes shine{from{background-position:0% 50%}to{background-position:200% 50%}}
+.fade{animation:fadeUp .9s ease both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,4vw,44px);background:rgba(5,5,5,.84);backdrop-filter:blur(14px);border-bottom:1px solid rgba(251,146,60,.22)}
+.logo{font-size:1.35rem;font-weight:950}.logo .orange{color:#fb923c}.logo .pink{color:#f472b6}
+.links{display:flex;gap:22px;flex-wrap:wrap;font-weight:750;color:#e7e5e4}.links a:hover{color:#f472b6}
+.navcta{background:linear-gradient(90deg,#f97316,#ec4899);color:#fff!important;padding:9px 18px;border-radius:999px}
+.hero{position:relative;text-align:center;padding:clamp(70px,11vw,130px) 20px 84px;background:radial-gradient(920px 540px at 8% 5%,rgba(249,115,22,.5),transparent 60%),radial-gradient(980px 640px at 95% 12%,rgba(236,72,153,.52),transparent 62%),linear-gradient(165deg,#000,#1c0a14 55%,#180b02)}
+.hero:before{content:"🔧";position:absolute;left:6%;top:20%;font-size:4rem;animation:float 5s ease-in-out infinite}
+.hero:after{content:"🎵";position:absolute;right:6%;top:26%;font-size:4rem;animation:float 6s ease-in-out infinite}
+.badge{display:inline-block;padding:8px 18px;border:1px solid rgba(251,146,60,.65);border-radius:999px;background:rgba(249,115,22,.13);color:#fdba74;font-weight:850;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(3rem,9.5vw,7rem);line-height:.98;margin:24px 0 16px;letter-spacing:-.035em}
 h1 .orange{color:#fb923c}h1 .pink{color:#f472b6}
-.sub{max-width:680px;margin:auto;color:#d6d3d1;font-size:1.12rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.card{position:relative;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:34px 26px;transition:.25s;display:block}
+.grad{background:linear-gradient(90deg,#fb923c,#f472b6,#fb923c);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+.sub{max-width:780px;margin:auto;color:#e7e5e4;font-size:1.14rem}
+.buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.btn{padding:16px 28px;border-radius:999px;font-weight:900;transition:.22s;display:inline-block}.btn:hover{transform:translateY(-4px) scale(1.02)}
+.primary{background:linear-gradient(90deg,#f97316,#ec4899);color:#fff;box-shadow:0 16px 38px rgba(236,72,153,.32)}
+.secondary{border:2px solid rgba(251,146,60,.75);color:#ffedd5;background:rgba(249,115,22,.1)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;max-width:980px;margin:54px auto 0}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:22px;backdrop-filter:blur(8px);transition:.25s}.stat:hover{transform:translateY(-6px);border-color:#f472b6}
+.stat b{display:block;font-size:2rem;line-height:1.1;color:#fb923c}.stat span{color:#d6d3d1;font-weight:700}
+.strip{overflow:hidden;background:linear-gradient(90deg,#f97316,#ec4899);color:#fff;font-weight:950;padding:12px 0;transform:rotate(-1deg) scale(1.02)}
+.strip div{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:marquee 22s linear infinite}
+section{max-width:1160px;margin:auto;padding:84px 20px}
+.kicker{text-align:center;color:#f472b6;font-weight:950;letter-spacing:.15em;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(2.1rem,5.5vw,3.4rem);line-height:1.08;margin:8px 0 12px;letter-spacing:-.03em}
+.lead{text-align:center;color:#c9c2bd;margin:0 auto 44px;max-width:740px;font-size:1.06rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{position:relative;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.15);border-radius:30px;padding:36px 27px;transition:.28s;display:flex;flex-direction:column}
 .card:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,#f97316,#ec4899)}
-.card:hover{transform:translateY(-8px);border-color:#f472b6;box-shadow:0 24px 55px rgba(0,0,0,.6)}
-.icon{font-size:3.2rem;line-height:1}.card h2{margin:18px 0 8px;font-size:1.55rem}.card p{margin:0;color:#d6d3d1}
-.go{display:inline-block;margin-top:22px;font-weight:800;color:#fb923c}.card:hover .go{color:#f472b6}
-footer{text-align:center;color:#a8a29e;padding:34px 20px;border-top:1px solid rgba(255,255,255,.1)}
-@media(max-width:560px){main{padding:52px 16px 42px}.card{padding:28px 22px}}
+.card:hover{transform:translateY(-10px) rotate(-.4deg);border-color:#f472b6;box-shadow:0 28px 58px rgba(0,0,0,.62)}
+.icon{font-size:3.6rem;line-height:1}.card h3{margin:18px 0 8px;font-size:1.55rem}.card p{margin:0;color:#d6d3d1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tags span{font-size:.82rem;font-weight:800;padding:5px 11px;border-radius:999px;background:rgba(249,115,22,.14);border:1px solid rgba(251,146,60,.4);color:#fed7aa}
+.go{margin-top:auto;padding-top:24px;font-weight:950;color:#fb923c}.card:hover .go{color:#f472b6}
+.about{background:linear-gradient(160deg,#14060d,#0a0a0a);border-block:1px solid rgba(244,114,182,.18)}
+.aboutgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;align-items:center}
+.aboutbox{font-size:1.08rem;color:#e7e5e4}.aboutbox strong{color:#fb923c}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.value{padding:24px;border-radius:24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);text-align:center;transition:.25s}.value:hover{transform:translateY(-6px);background:rgba(236,72,153,.13)}
+.value .icon{font-size:2.5rem}.value h3{margin:10px 0 5px}.value p{margin:0;color:#c9c2bd;font-size:.95rem}
+.cta{text-align:center;background:radial-gradient(720px 380px at 15% 0%,rgba(249,115,22,.55),transparent 60%),radial-gradient(720px 380px at 90% 10%,rgba(236,72,153,.5),transparent 60%),#12060c;border:1px solid rgba(244,114,182,.4);border-radius:36px;padding:60px 26px}
+footer{background:#000;border-top:1px solid rgba(255,255,255,.1);padding:50px 20px;text-align:center;color:#a8a29e}
+footer .logo{color:#fff7ed}footer a{color:#fb923c;font-weight:800}footer a:hover{color:#f472b6}
+.footlinks{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+.top{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#f97316,#ec4899);color:#fff;font-weight:950;box-shadow:0 14px 32px rgba(0,0,0,.5);z-index:40}
+@media(max-width:700px){.links a:not(.navcta){display:none}.hero:before,.hero:after{display:none}.btn{width:100%;max-width:380px}section{padding:62px 16px}.values{grid-template-columns:1fr}}
 </style>
 </head>
-<body>
-<main>
+<body id="top">
+<nav><a class="logo" href="#top">Petrakos <span class="orange">Group</span> <span class="pink">Όμιλος</span></a><div class="links"><a href="#brands">Brands</a><a href="#about">Ο όμιλος</a><a href="https://pcnapnikos-alt.github.io/nickfix/">NickFix</a><a href="https://youtube.com/@1sterrormusic">1st.error</a><a class="navcta" href="https://discord.gg/9Y8zJw8qHY">Discord</a></div></nav>
 <header class="hero">
-<span class="badge">✨ Ο όμιλος</span>
-<h1>Petrakos <span class="orange">Group</span> <span class="pink">Όμιλος</span></h1>
-<p class="sub">Τεχνολογία, δημιουργία και μουσική — όλες οι δραστηριότητες του ομίλου, σε ένα σημείο. Διάλεξε πού θέλεις να πας.</p>
+<span class="badge fade">✨ Τεχνολογία • Δημιουργία • Μουσική • Κοινότητα</span>
+<h1 class="fade d1">Petrakos <span class="orange">Group</span><br><span class="grad">Όμιλος</span></h1>
+<p class="sub fade d2">Ένας όμιλος, τέσσερις κόσμοι. Επισκευές τεχνολογίας στο NickFix, δημιουργία στο Nistudio Petrakos, μουσική από τον 1st.error και η κοινότητά μας στο Discord.</p>
+<div class="buttons fade d3"><a class="btn primary" href="#brands">🚀 Ανακάλυψε τα brands</a><a class="btn secondary" href="#about">🏢 Γνώρισε τον όμιλο</a></div>
+<div class="stats">
+<div class="stat"><b>4</b><span>brands &amp; κοινότητες</span></div>
+<div class="stat"><b>🔧</b><span>τεχνολογία &amp; επισκευές</span></div>
+<div class="stat"><b>🎵</b><span>μουσική &amp; δημιουργία</span></div>
+<div class="stat"><b>💬</b><span>κοινότητα στο Discord</span></div>
+</div>
 </header>
-<section class="grid">
-<a class="card" href="https://pcnapnikos-alt.github.io/nickfix/"><div class="icon">🔧</div><h2>NickFix</h2><p>Το όπλο στην τεχνολογία: NickFix — επισκευές κινητών, tablet, laptop, PC, TV και κονσολών.</p><span class="go">Μπες στο NickFix →</span></a>
-<a class="card" href="https://nistudiopetrakos-140297.webnode.gr/"><div class="icon">🎨</div><h2>Nistudio Petrakos</h2><p>Δημιουργία και studio — επισκεφθείτε το Nistudio Petrakos.</p><span class="go">Μπες στο Nistudio →</span></a>
-<a class="card" href="https://youtube.com/@1sterrormusic"><div class="icon">🎵</div><h2>1st.error</h2><p>Μουσική στο YouTube — άκουσε τα κομμάτια του 1st.error.</p><span class="go">Άκου στο YouTube →</span></a>
-<a class="card" href="https://discord.gg/9Y8zJw8qHY"><div class="icon">💬</div><h2>Discord</h2><p>Έλα στην κοινότητά μας στο Discord και πες ένα γεια.</p><span class="go">Μπες στο Discord →</span></a>
+<div class="strip"><div><span>🔧 NICKFIX</span><span>🎨 NISTUDIO PETRAKOS</span><span>🎵 1ST.ERROR</span><span>💬 DISCORD</span><span>🔧 NICKFIX</span><span>🎨 NISTUDIO PETRAKOS</span><span>🎵 1ST.ERROR</span><span>💬 DISCORD</span></div></div>
+<section id="brands">
+<p class="kicker">Τα brands μας</p><h2>Διάλεξε τον κόσμο σου</h2>
+<p class="lead">Κάθε brand του ομίλου έχει τη δική του ταυτότητα — όλα όμως με το ίδιο μεράκι.</p>
+<div class="grid">
+<a class="card" href="https://pcnapnikos-alt.github.io/nickfix/"><div class="icon">🔧</div><h3>NickFix</h3><p>Το όπλο στην τεχνολογία: NickFix. Επισκευές κινητών, tablet, laptop, PC, TV και κονσολών, αναβαθμίσεις και e-shop με προσφορές όπως το NZXT H210i στα 50€.</p><div class="tags"><span>Επισκευές</span><span>E-shop</span><span>Αναβαθμίσεις</span></div><span class="go">Μπες στο NickFix →</span></a>
+<a class="card" href="https://nistudiopetrakos-140297.webnode.gr/"><div class="icon">🎨</div><h3>Nistudio Petrakos</h3><p>Ο δημιουργικός χώρος του ομίλου. Το Nistudio Petrakos είναι το studio μας για ιδέες, projects και δημιουργική δουλειά με προσωπική σφραγίδα.</p><div class="tags"><span>Studio</span><span>Δημιουργία</span><span>Projects</span></div><span class="go">Μπες στο Nistudio →</span></a>
+<a class="card" href="https://youtube.com/@1sterrormusic"><div class="icon">🎵</div><h3>1st.error</h3><p>Η μουσική πλευρά του ομίλου. Ο 1st.error ανεβάζει κομμάτια στο YouTube — βάλε ακουστικά, πάτα play και ταξίδεψε.</p><div class="tags"><span>Μουσική</span><span>YouTube</span><span>Νέα κομμάτια</span></div><span class="go">Άκου στο YouTube →</span></a>
+<a class="card" href="https://discord.gg/9Y8zJw8qHY"><div class="icon">💬</div><h3>Discord</h3><p>Η κοινότητά μας. Έλα στο Discord του ομίλου για κουβέντα, νέα, βοήθεια με τεχνολογία και παρέα από όλο τον κόσμο του Petrakos Group.</p><div class="tags"><span>Κοινότητα</span><span>Chat</span><span>Νέα</span></div><span class="go">Μπες στο Discord →</span></a>
+</div>
 </section>
-</main>
-<footer>Petrakos Group Όμιλος</footer>
+<div class="about"><section id="about">
+<p class="kicker">Για τον όμιλο</p><h2>Ένα όνομα, πολλές ιδέες</h2>
+<p class="lead">Ο Petrakos Group Όμιλος γεννήθηκε από αγάπη για την τεχνολογία και τη δημιουργία — και μεγαλώνει μαζί με την κοινότητά του.</p>
+<div class="aboutgrid">
+<div class="aboutbox"><p>Ξεκινήσαμε με μια απλή ιδέα: <strong>να φτιάχνουμε πράγματα</strong> — συσκευές που ξαναδουλεύουν, projects που παίρνουν μορφή, μουσική που ακούγεται.</p><p>Σήμερα ο όμιλος ενώνει το <strong>NickFix</strong> για επισκευές και e-shop, το <strong>Nistudio Petrakos</strong> για δημιουργία, τον <strong>1st.error</strong> για μουσική και το <strong>Discord</strong> για την κοινότητα που τα δένει όλα μαζί.</p><p>Ό,τι κι αν ψάχνεις — λύση για τη συσκευή σου, έμπνευση ή παρέα — κάπου εδώ μέσα θα το βρεις.</p><div class="buttons" style="justify-content:flex-start"><a class="btn primary" href="https://discord.gg/9Y8zJw8qHY">💬 Έλα στην κοινότητα</a></div></div>
+<div class="values">
+<div class="value"><div class="icon">❤️</div><h3>Μεράκι</h3><p>Ό,τι κάνουμε, το κάνουμε σαν δικό μας.</p></div>
+<div class="value"><div class="icon">🤝</div><h3>Εμπιστοσύνη</h3><p>Καθαρά λόγια και τίμιες τιμές.</p></div>
+<div class="value"><div class="icon">💡</div><h3>Ιδέες</h3><p>Πάντα κάτι νέο ετοιμάζεται.</p></div>
+<div class="value"><div class="icon">👥</div><h3>Κοινότητα</h3><p>Οι άνθρωποί μας είναι η δύναμή μας.</p></div>
+</div>
+</div>
+</section></div>
+<section><div class="cta">
+<p class="kicker">Ξεκίνα από εδώ</p><h2>Πού θέλεις να πας πρώτα;</h2>
+<p class="lead" style="margin-bottom:8px">Χάλασε συσκευή; NickFix. Θέλεις μουσική; 1st.error. Θέλεις παρέα; Discord.</p>
+<div class="buttons"><a class="btn primary" href="https://pcnapnikos-alt.github.io/nickfix/">🔧 NickFix</a><a class="btn secondary" href="https://nistudiopetrakos-140297.webnode.gr/">🎨 Nistudio</a><a class="btn secondary" href="https://youtube.com/@1sterrormusic">🎵 1st.error</a><a class="btn secondary" href="https://discord.gg/9Y8zJw8qHY">💬 Discord</a></div>
+</div></section>
+<footer><div class="logo">Petrakos <span class="orange">Group</span> <span class="pink">Όμιλος</span></div>
+<div class="footlinks"><a href="https://pcnapnikos-alt.github.io/nickfix/">NickFix</a><a href="https://nistudiopetrakos-140297.webnode.gr/">Nistudio Petrakos</a><a href="https://youtube.com/@1sterrormusic">1st.error</a><a href="https://discord.gg/9Y8zJw8qHY">Discord</a></div>
+<p>Τεχνολογία • Δημιουργία • Μουσική • Κοινότητα</p><p>© Petrakos Group Όμιλος</p></footer>
+<a class="top" href="#top" aria-label="Επάνω">↑</a>
 </body>
 </html>
